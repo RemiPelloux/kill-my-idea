@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.1 — 2026-11-30
+
+- `build` writes the Pelloux guidelines with a new rule 0, "Start from the problem": read the real
+  cases before any code, write a risk table before automating a decision, decide ambiguities in
+  writing, give the reviewer the related cases, and spend time on the problem before tooling.
+  Same text as rule 0 of [pelloux-guidelines](https://github.com/RemiPelloux/pelloux-guidelines) 1.2.0.
+
 ## 1.3.0 — 2026-11-12
 
 - **New skill, `/kill-my-idea:nuke`:** every step in one command. Kill, a deep dive only when the
